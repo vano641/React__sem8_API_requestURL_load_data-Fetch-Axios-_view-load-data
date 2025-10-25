@@ -2,11 +2,14 @@ import React from "react";
 import GistList from "./components/GistList";
 import PublicGists from "./components/PublicGists";
 
+import WeatherComponent from "./components/WeatherComponent";
+
 function App() {
   return (
     <>
-      <GistList />
-      <PublicGists />
+      <WeatherComponent />
+      {/* <GistList />
+      <PublicGists /> */}
     </>
     
   );
